@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" role="img" aria-label="Full-stack engineer, from database to device">
+  <defs>
+    <clipPath id="k0"><rect class="w w0" x="150" y="8" width="635.6" height="44"/></clipPath>
+    <clipPath id="k1"><rect class="w w1" x="150" y="8" width="635.6" height="44"/></clipPath>
+    <clipPath id="k2"><rect class="w w2" x="150" y="8" width="606.8" height="44"/></clipPath>
+    <clipPath id="k3"><rect class="w w3" x="150" y="8" width="563.6" height="44"/></clipPath>
+    <clipPath id="k4"><rect class="w w4" x="150" y="8" width="563.6" height="44"/></clipPath>
+  </defs>
+  <style>
+    .t,.p{font-family:'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',Menlo,monospace;font-size:24px;font-weight:600}
+    .t{fill:#06B6D4}
+    .p{fill:#8B5CF6}
+    .w{transform-box:fill-box;transform-origin:left center}
+    .blink{fill:#8B5CF6;animation:blink 1s step-end infinite}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes t0{0%{transform:scaleX(0)}8.0%{transform:scaleX(1)}16.0%{transform:scaleX(1)}19.0%,100%{transform:scaleX(0)}}
+    .w0{animation:t0 25s steps(44) infinite}
+    @keyframes m0{0%{opacity:1;transform:translateX(0)}8.0%{transform:translateX(633.6px)}16.0%{opacity:1;transform:translateX(633.6px)}19.0%{opacity:1;transform:translateX(0)}19.5%,100%{opacity:0;transform:translateX(0)}}
+    .c0{animation:m0 25s steps(44) infinite}
+    @keyframes t1{0%,20.0%{transform:scaleX(0)}28.0%{transform:scaleX(1)}36.0%{transform:scaleX(1)}39.0%,100%{transform:scaleX(0)}}
+    .w1{animation:t1 25s steps(44) infinite}
+    @keyframes m1{0%,20.0%{opacity:0;transform:translateX(0)}20.1%{opacity:1;transform:translateX(0)}28.0%{transform:translateX(633.6px)}36.0%{opacity:1;transform:translateX(633.6px)}39.0%{opacity:1;transform:translateX(0)}39.5%,100%{opacity:0;transform:translateX(0)}}
+    .c1{animation:m1 25s steps(44) infinite}
+    @keyframes t2{0%,40.0%{transform:scaleX(0)}48.0%{transform:scaleX(1)}56.0%{transform:scaleX(1)}59.0%,100%{transform:scaleX(0)}}
+    .w2{animation:t2 25s steps(42) infinite}
+    @keyframes m2{0%,40.0%{opacity:0;transform:translateX(0)}40.1%{opacity:1;transform:translateX(0)}48.0%{transform:translateX(604.8px)}56.0%{opacity:1;transform:translateX(604.8px)}59.0%{opacity:1;transform:translateX(0)}59.5%,100%{opacity:0;transform:translateX(0)}}
+    .c2{animation:m2 25s steps(42) infinite}
+    @keyframes t3{0%,60.0%{transform:scaleX(0)}68.0%{transform:scaleX(1)}76.0%{transform:scaleX(1)}79.0%,100%{transform:scaleX(0)}}
+    .w3{animation:t3 25s steps(39) infinite}
+    @keyframes m3{0%,60.0%{opacity:0;transform:translateX(0)}60.1%{opacity:1;transform:translateX(0)}68.0%{transform:translateX(561.6px)}76.0%{opacity:1;transform:translateX(561.6px)}79.0%{opacity:1;transform:translateX(0)}79.5%,100%{opacity:0;transform:translateX(0)}}
+    .c3{animation:m3 25s steps(39) infinite}
+    @keyframes t4{0%,80.0%{transform:scaleX(0)}88.0%{transform:scaleX(1)}96.0%{transform:scaleX(1)}99.0%,100%{transform:scaleX(0)}}
+    .w4{animation:t4 25s steps(39) infinite}
+    @keyframes m4{0%,80.0%{opacity:0;transform:translateX(0)}80.1%{opacity:1;transform:translateX(0)}88.0%{transform:translateX(561.6px)}96.0%{opacity:1;transform:translateX(561.6px)}99.0%{opacity:1;transform:translateX(0)}99.5%,100%{opacity:0;transform:translateX(0)}}
+    .c4{animation:m4 25s steps(39) infinite}
+    @media (prefers-reduced-motion: reduce){.w,.c{animation:none}.c{opacity:0}.t1,.t2,.t3,.t4{display:none}}
+  </style>
+  <text class="p" x="118" y="39">&gt;</text>
+  <text class="t t0" x="150" y="39" textLength="633.6" lengthAdjust="spacing" clip-path="url(#k0)">Full-stack engineer, from database to device</text>
+  <g class="c c0"><rect class="blink" x="152" y="15" width="12" height="30" rx="2"/></g>
+  <text class="t t1" x="150" y="39" textLength="633.6" lengthAdjust="spacing" clip-path="url(#k1)">C# and .NET APIs that stay fast and reliable</text>
+  <g class="c c1"><rect class="blink" x="152" y="15" width="12" height="30" rx="2"/></g>
+  <text class="t t2" x="150" y="39" textLength="604.8" lengthAdjust="spacing" clip-path="url(#k2)">React, Next.js and React Native interfaces</text>
+  <g class="c c2"><rect class="blink" x="152" y="15" width="12" height="30" rx="2"/></g>
+  <text class="t t3" x="150" y="39" textLength="561.6" lengthAdjust="spacing" clip-path="url(#k3)">Cloud-native on AWS, shipped with CI/CD</text>
+  <g class="c c3"><rect class="blink" x="152" y="15" width="12" height="30" rx="2"/></g>
+  <text class="t t4" x="150" y="39" textLength="561.6" lengthAdjust="spacing" clip-path="url(#k4)">Clean code. Solid tests. Calm releases.</text>
+  <g class="c c4"><rect class="blink" x="152" y="15" width="12" height="30" rx="2"/></g>
+</svg>

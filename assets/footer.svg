@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Animated wave">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.25" stop-color="#06B6D4"/>
+      <stop offset="0.5" stop-color="#DB2777"/>
+      <stop offset="0.75" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .front { animation: flow 12s linear infinite; }
+    .back { animation: flow 19s linear infinite reverse; }
+    @keyframes flow { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    @media (prefers-reduced-motion: reduce) { .front, .back { animation: none; } }
+  </style>
+  <g class="back" opacity="0.35">
+    <path d="M0 66 Q150 36 300 66 T600 66 T900 66 T1200 66 T1500 66 T1800 66 T2100 66 T2400 66 V120 H0 Z" fill="url(#wave)"/>
+  </g>
+  <g class="front" opacity="0.85">
+    <path d="M0 84 Q150 58 300 84 T600 84 T900 84 T1200 84 T1500 84 T1800 84 T2100 84 T2400 84 V120 H0 Z" fill="url(#wave)"/>
+  </g>
+</svg>
